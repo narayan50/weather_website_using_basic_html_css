@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SkyCast</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #e0f7ff;
+            text-align: center;
+            padding: 40px;
+            background: url(img/pexels-eberhardgross-2310713.jpg);
+            background-size: cover;
+        }
+        .weather-box {
+            background: white;
+            width: 400px;
+            margin: auto;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 10px rgba(243, 17, 17, 0.2);
+            margin-top: 30px;
+        }
+        .temp {
+            font-size: 50px;
+            font-weight: bold;
+        }
+        .city {
+            font-size: 25px;
+        }
+        input {
+            padding: 8px;
+            width: 200px;
+        }
+        .button {
+            padding: 8px 12px;
+            background: #ffab4a;
+            border: 1px solid #fffdfb;
+        }
+        nav a {
+            text-decoration: none;
+            color: #fafafa;
+            margin: 0 10px;
+            font-size: 25px;
+           
+        }
+        .box{
+            display: inline-block;
+            margin-right: 20px;
+            margin-top: 50px;
+           
+        }
+        .bar{
+            background-color:  rgb(82, 82, 76,30%); ;
+          
+            padding: 10px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+        .headline{
+            color: #ffffff;
+            margin-top: 50px;
+            left: 0px;
+        }
+        table {
+            width: 80%;
+            margin-left: 0px;
+            border-collapse: collapse;
+            margin-top: 20px;
+            background-color: #ffffffc4;
+            text-align: left;
+        }
+    </style>
+</head>
+<>
+    <div class="bar">
+<nav>
+    <a href="index.html" >Home</a> |  
+    <a href="about.html">About</a> |  
+    <a href="contact.html">Contact</a> |
+    <a href="#" >Latest Updates</a>     
+</nav>  
+</div>
+    <h1>SkyCast</h1>
+
+    <input type="text" placeholder="Enter City">
+    <button class="button">Search</button>
+
+    <div class="weather-box">
+        <img src="https://cdn-icons-png.flaticon.com/512/1163/1163661.png" width="80">
+        <div class="temp">28°C</div>
+        <div class="city">Mumbai</div>
+        <p>Sunny Day</p>
+    </div>
+    <!-- other citys -->
+    <div class="box"  style="margin-top: 20px;">
+        <img src="https://cdn-icons-png.flaticon.com/512/1163/1163661.png" width="80">
+        <div class="temp">22°C</div>
+        <div class="city">London</div>
+        <p>Cloudy</p>
+    </div>
+  
+    <div class="box">
+        <img src="https://cdn-icons-png.flaticon.com/512/1163/1163661.png" width="80">
+        <div class="temp">28°C</div>
+        <div class="city">Mumbai</div>
+        <p>Sunny Day</p>
+    </div>
+    <!-- other citys -->
+    <div class="box"  style="margin-top: 20px;">
+        <img src="https://cdn-icons-png.flaticon.com/512/1163/1163661.png" width="80">
+        <div class="temp">22°C</div>
+        <div class="city">London</div>
+        <p>Cloudy</p>
+        
+    </div>
+        <!-- city 4 -->
+    <div class="box"  style="margin-top: 20px;">
+        <img src="https://cdn-icons-png.flaticon.com/512/1163/1163661.png" width="80">
+        <div class="temp">30°C</div>    
+        <div class="city">Dubai</div>
+        <p>Sunny</p>
+    </div>
+        <!-- city 5 -->
+    <div class="box"  style="margin-top: 20px;">
+        <img src="https://cdn-icons-png.flaticon.com/512/1163           
+
+/1163661.png" width="80">
+        <div class="temp">18°C</div>            
+        <div class="city">Tokyo</div>
+        <p>Rainy</p>    
+    </div>
+
+    <!-- Table AQI-->
+
+    <h1 class="headline">Air Quality Index</h1>
+     <table border="1px" >
+        <tr width="50px">
+            <th>Rank</th>
+            <th style="width: 500px; height: 30px;">City</th>
+            <th style="width:90px ">AQI</th>
+            <th style="width:300px">Status</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>New Delhi</td>
+            <td>350</td>
+            <td>Hazardous</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Mumbai</td>
+            <td>300</td>
+            <td>Very Unhealthy</td>
+        </tr>
+        <tr>        
+            <td>3</td>
+            <td>Punjab</td>
+            <td>280</td>
+            <td>Unhealthy</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>Chennai</td>
+            <td>200</td>
+            <td>Unhealthy for Sensitive Groups</td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td>Bangalore</td>
+            <td>150</td>
+            <td>Moderate</td>
+        </tr>
+         <tr>
+            <td>5</td>
+            <td>Darjeeling</td>
+            <td>150</td>
+            <td>Moderate</td>
+        </tr>
+         <tr>
+            <td>5</td>
+            <td>Kochi</td>
+            <td>150</td>
+            <td>Moderate</td>
+        </tr>
+         <tr>
+            <td>5</td>
+            <td>Shreenagar</td>
+            <td>150</td>
+            <td>Moderate</td>
+        </tr>
+         <tr>
+            <td>5</td>
+            <td>Vishka patanam</td>
+            <td>150</td>
+            <td>Moderate</td>
+        </tr>
+         <tr>
+            <td>5</td>
+            <td>Lucknow</td>
+            <td>150</td>
+            <td>Moderate</td>
+        </tr>
+        
+     </table>
+   
+   
+</body>
+</html>
