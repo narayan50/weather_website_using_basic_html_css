@@ -3,6 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <title>SkyCast</title>
+    <!-- font link -->
+     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- style -->
+
     <style>
         body {
             font-family: Arial;
@@ -11,6 +16,8 @@
             padding: 40px;
             background: url(img/pexels-eberhardgross-2310713.jpg);
             background-size: cover;
+            background-repeat: no-repeat;
+              font-family: monospace !important;
         }
         .weather-box {
             background: white;
@@ -20,13 +27,16 @@
             border-radius: 10px;
             box-shadow: 0 10px rgba(243, 17, 17, 0.2);
             margin-top: 30px;
+            
         }
         .temp {
             font-size: 50px;
             font-weight: bold;
+            
         }
         .city {
             font-size: 25px;
+             
         }
         input {
             padding: 8px;
@@ -35,19 +45,28 @@
         .button {
             padding: 8px 12px;
             background: #ffab4a;
-            border: 1px solid #fffdfb;
+            border: 0.5px solid #fffdfb;
+            box-shadow: #ffffff 0px 4px 29px 1px;
+            border-radius: 5px;
+           
+            
         }
         nav a {
             text-decoration: none;
             color: #fafafa;
             margin: 0 10px;
             font-size: 25px;
+            
            
         }
         .box{
             display: inline-block;
-            margin-right: 20px;
+            margin-right: 50px;
             margin-top: 50px;
+              width: 80px;      /* reduce width here */
+             height: 80px; 
+           
+      
            
         }
         .bar{
@@ -67,18 +86,42 @@
             margin-left: 0px;
             border-collapse: collapse;
             margin-top: 20px;
-            background-color: #ffffffc4;
+            background-color: hsla(0, 0%, 100%, 0.486);
             text-align: left;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: rgb(86, 159, 255) 0px 4px 29px 1px;
+          
+        }
+        .t-container{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        /* table border */
+        th, td {
+            padding: 8px 8px;
+            border: 1px solid #ddd;
+           
+        }
+        .foot{
+            margin-top: 50px;
+            height: 50px;
+            background-color: rgb(82, 82, 76,30%);
+        }
+        footer p{
+            color: #fafafa;
+            padding: 15px;
         }
     </style>
 </head>
-<>
+
     <div class="bar">
 <nav>
     <a href="index.html" >Home</a> |  
     <a href="about.html">About</a> |  
     <a href="contact.html">Contact</a> |
-    <a href="#" >Latest Updates</a>     
+    <a href="NEWS.HTML" >Latest Updates</a>     
 </nav>  
 </div>
     <h1>SkyCast</h1>
@@ -94,46 +137,46 @@
     </div>
     <!-- other citys -->
     <div class="box"  style="margin-top: 20px;">
-        <img src="https://cdn-icons-png.flaticon.com/512/1163/1163661.png" width="80">
+        <img src="https://cdn-icons-png.flaticon.com/512/6316/6316087.png" width="50px">
         <div class="temp">22°C</div>
         <div class="city">London</div>
         <p>Cloudy</p>
     </div>
   
     <div class="box">
-        <img src="https://cdn-icons-png.flaticon.com/512/1163/1163661.png" width="80">
+        <img src="https://cdn-icons-png.flaticon.com/512/1163/1163661.png" width="50">
         <div class="temp">28°C</div>
-        <div class="city">Mumbai</div>
+        <div class="city">Bijing</div>
         <p>Sunny Day</p>
     </div>
     <!-- other citys -->
     <div class="box"  style="margin-top: 20px;">
-        <img src="https://cdn-icons-png.flaticon.com/512/1163/1163661.png" width="80">
+        <img src="https://cdn-icons-png.flaticon.com/512/6316/6316087.png" width="50">
         <div class="temp">22°C</div>
-        <div class="city">London</div>
+        <div class="city">Moscow</div>
         <p>Cloudy</p>
         
+
     </div>
         <!-- city 4 -->
     <div class="box"  style="margin-top: 20px;">
-        <img src="https://cdn-icons-png.flaticon.com/512/1163/1163661.png" width="80">
+        <img src="img/sun.png" width="50">
         <div class="temp">30°C</div>    
-        <div class="city">Dubai</div>
+        <div class="city">Berlin</div>
         <p>Sunny</p>
     </div>
         <!-- city 5 -->
     <div class="box"  style="margin-top: 20px;">
-        <img src="https://cdn-icons-png.flaticon.com/512/1163           
-
-/1163661.png" width="80">
+<img src="img/storm.png" width="50">
         <div class="temp">18°C</div>            
-        <div class="city">Tokyo</div>
+        <div class="city">Dubai</div>
         <p>Rainy</p>    
     </div>
 
     <!-- Table AQI-->
 
     <h1 class="headline">Air Quality Index</h1>
+    <div class="t-container">
      <table border="1px" >
         <tr width="50px">
             <th>Rank</th>
@@ -145,65 +188,84 @@
             <td>1</td>
             <td>New Delhi</td>
             <td>350</td>
-            <td>Hazardous</td>
+            <td style="background-color: rgba(129, 4, 4, 0.37);">Hazardous</td>
         </tr>
         <tr>
             <td>2</td>
             <td>Mumbai</td>
             <td>300</td>
-            <td>Very Unhealthy</td>
+            <td style="background-color: rgb(161, 0, 0);">Very Unhealthy</td>
         </tr>
         <tr>        
             <td>3</td>
             <td>Punjab</td>
             <td>280</td>
-            <td>Unhealthy</td>
+            <td style="background-color: rgba(255, 0, 0, 0.192);">Unhealthy</td>
         </tr>
         <tr>
             <td>4</td>
             <td>Chennai</td>
             <td>200</td>
-            <td>Unhealthy for Sensitive Groups</td>
+            <td style="background-color: rgba(131, 77, 77, 0.507);">Unhealthy for Sensitive Groups</td>
         </tr>
         <tr>
             <td>5</td>
             <td>Bangalore</td>
             <td>150</td>
-            <td>Moderate</td>
+            <td style="background-color: rgba(252, 214, 133, 0.76);">Moderate</td>
         </tr>
          <tr>
             <td>5</td>
             <td>Darjeeling</td>
             <td>150</td>
-            <td>Moderate</td>
+            <td style="background-color: rgba(252, 214, 133, 0.76);">Moderate</td>
         </tr>
          <tr>
             <td>5</td>
             <td>Kochi</td>
             <td>150</td>
-            <td>Moderate</td>
+            <td style="background-color: rgba(252, 214, 133, 0.76);">Moderate</td>
         </tr>
          <tr>
             <td>5</td>
             <td>Shreenagar</td>
             <td>150</td>
-            <td>Moderate</td>
+            <td style="background-color: rgba(252, 214, 133, 0.76);">Moderate</td>
         </tr>
          <tr>
             <td>5</td>
             <td>Vishka patanam</td>
             <td>150</td>
-            <td>Moderate</td>
+            <td style="background-color: rgba(30, 151, 0, 0.37);">Good(normal)</td>
         </tr>
          <tr>
             <td>5</td>
             <td>Lucknow</td>
             <td>150</td>
-            <td>Moderate</td>
+            <td style="background-color: rgba(197, 226, 142, 0.692);">Normal</td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td>Hydrabad</td>
+            <td>150</td>
+            <td style="background-color: rgba(30, 151, 0, 0.37);">Good(normal)</td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td>Patna</td>
+            <td>150</td>
+            <td style="background-color: rgba(197, 226, 142, 0.692);">Normal</td>
         </tr>
         
      </table>
+     </div>
    
-   
+   <footer>
+    <DIV class="foot">
+     <p>&copy; 2024 SkyCast. All rights reserved.</p>  
+    </DIV>
+    
+    </footer>
+
 </body>
 </html>

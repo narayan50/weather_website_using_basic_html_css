@@ -1,47 +1,81 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
+    <!-- external css -->
+    <link rel="stylesheet" href="style.css" />
     <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 40px;
-            background: url(img/parachute-5408876_1280.jpg);
+      body {
+        font-family: monospace !important;
+        margin: 40px;
+        background: url(img/parachute-5408876_1280.jpg);
+      }
+      h1 {
+        color: #f8eaea;
+      }
+      p {
+        font-size: 18px;
+        line-height: 1.6;
+        color: #555555;
+      }
+      nav a {
+        text-decoration: none;
+        color: #fafafa;
+        margin: 0 10px;
+        font-size: 25px;
+      }
+      .bar {
+        background-color: rgb(82, 82, 76, 30%);
+
+        padding: 10px;
+        border-radius: 5px;
+        margin-bottom: 20px;
+        justify-content: center;
+        text-align: center;
+      }
+      p {
+        text-align: justify;
+        width: 600px;
+        color: #f8eaea;
+      }
+       .foot{
+            margin-top: 50px;
+            height: 50px;
+            background-color: rgb(82, 82, 76,30%);
         }
-        h1 {
-            color: #f8eaea;
+        footer p{
+            color: #fafafa;
+            padding: 15px;
         }
-        p {
-            font-size: 18px;
-            line-height: 1.6;
-            color: #555555;
-        }   
-        nav a {
-            text-decoration: none;
-            color: #0401d6;
-            margin: 0 10px;
-            justify-content: center;
-            text-align: center;
-           
-        }  
-        p{
-            text-align: justify;
-            width: 600px;
-            color: #f8eaea;
-        }  
-        </style>
-</head>
-<body>
-    <nav>
-    <a href="index.html" >Home</a> |  
-    <a href="about.html">About</a> |  
-    <a href="contact.html">Contact</a> |
-    <a href="#" >Latest Updates</a>     
-</nav>  
+    </style>
+  </head>
+  <body>
+    <div class="bar">
+      <nav>
+        <a href="index.html">Home</a> | <a href="about.html">About</a> |
+        <a href="contact.html">Contact</a> |
+        <a href="NEWS.HTML">Latest Updates</a>
+      </nav>
+    </div>
     <h1 sty>About SkyCast</h1>
-    <p>SkyCast is your reliable weather forecasting service, providing accurate and up-to-date              weather information for cities around the world. Our mission is to help you plan your day with confidence, whether you're heading to work, planning a trip, or just curious about the weather.</p>
-    <p>With SkyCast, you can easily check the current temperature, weather conditions, and forecasts for the days ahead. Stay informed and prepared with SkyCast!</p>           
-</body>
+    <p>
+      SkyCast is your reliable weather forecasting service, providing accurate
+      and up-to-date weather information for cities around the world. Our
+      mission is to help you plan your day with confidence, whether you're
+      heading to work, planning a trip, or just curious about the weather.
+    </p>
+    <p>
+      With SkyCast, you can easily check the current temperature, weather
+      conditions, and forecasts for the days ahead. Stay informed and prepared
+      with SkyCast!
+    </p>
+     <footer>
+    <DIV class="foot">
+     <p>&copy; 2024 SkyCast. All rights reserved.</p>  
+    </DIV>
+    
+    </footer>
+  </body>
 </html>
